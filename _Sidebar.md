@@ -2,8 +2,7 @@
 
 ###### Locale Templates
 
-* [[Basic]]
-* [[German]]
 * [[English]]
 * [[French]]
+* [[German]]
 * [[Spanish]]
