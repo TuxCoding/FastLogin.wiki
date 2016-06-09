@@ -1,3 +1,9 @@
+Credits: games647, ....
+
+FastLogin version: 1.5
+
+***
+
 ```yaml
 # FastLogin localization
 # Project site: https://www.spigotmc.org/resources/fastlogin.14153
@@ -79,11 +85,3 @@ invalid-requst: '&4Invalid request'
 
 
 ```
-
-
-***
-
-
-Credits: games647, ....
-
-FastLogin version: 1.5
