@@ -6,3 +6,4 @@
 * [[French]]
 * [[German]]
 * [[Spanish]]
+* [[Italian]]
