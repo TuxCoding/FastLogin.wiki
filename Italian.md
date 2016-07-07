@@ -92,9 +92,11 @@ not-started: '&cIl server non si è ancora avviato completamente. Per favore rip
 
 # Warning message if a user invoked /premium command
 premium-warning: '&c&lATTENZIONE: &6Questo comando &lDEVE&6 essere eseguito solo se sei realmente Premium
-Scrivi nuovamente &a/premium&6 again per confermare'
+Scrivi nuovamente &a/premium&r again per confermare'
 
 # ========= Bungee/Waterfall only ================================
 
 
 ```
+
+**NOTA BENE:** Il file deve essere salvato in **UTF-8** per essere visto correttamente su Minecraft.
