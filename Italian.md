@@ -4,6 +4,10 @@ FastLogin version: 1.5
 
 ***
 
+**NOTA BENE:** Il file deve essere salvato codificato in **UTF-8** per essere visto correttamente su Minecraft.
+
+***
+
 ```yaml
 # FastLogin localization
 # Project site: https://www.spigotmc.org/resources/fastlogin.14153
@@ -98,5 +102,3 @@ Scrivi nuovamente &a/premium&r again per confermare'
 
 
 ```
-
-**NOTA BENE:** Il file deve essere salvato in **UTF-8** per essere visto correttamente su Minecraft.
