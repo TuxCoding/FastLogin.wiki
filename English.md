@@ -1,6 +1,6 @@
 Credits: games647, ....
 
-FastLogin version: 1.5
+FastLogin version: 1.6.2
 
 ***
 
