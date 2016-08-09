@@ -96,7 +96,7 @@ not-started: '&cIl server non si è ancora avviato completamente. Per favore rip
 
 # Warning message if a user invoked /premium command
 premium-warning: '&c&lATTENZIONE: &6Questo comando &lDEVE&6 essere eseguito solo se sei realmente Premium
-Scrivi nuovamente &a/premium&r again per confermare'
+Scrivi nuovamente &a/premium&6 per confermare'
 
 # ========= Bungee/Waterfall only ================================
 
