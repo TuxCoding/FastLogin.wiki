@@ -78,7 +78,7 @@ wait-on-proxy: '&6Inoltro la richiesta...'
 # authentication. In this state the client expects a success packet with a encrypted connection or disconnect packet.
 # So we kick the player, if we cannot encrypt the connection. In other situation (example: premium name check),
 # the player will be just authenticated as cracked
-error-kick: '&4Si è veriticato un errore'
+error-kick: '&4Si è verificato un errore'
 
 # The server sents a verify token within the premium authentication reqest. If this doesn't match on response,
 # it could be another client sending malicious packets
