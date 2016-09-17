@@ -1,6 +1,6 @@
 Credits: Maxetto
 
-FastLogin version: 1.6.2
+FastLogin version: 1.9
 
 ***
 
@@ -32,8 +32,14 @@ FastLogin version: 1.6.2
 
 # ========= Shared (BungeeCord and Bukkit)   ============
 
+# Switch mode is activated and a new (non-whitelist) cracked player tries to join
+switch-kick-message: '&4Solo i giocatori Premium in Whitelist possono entrare nel server'
+
 # Player activated premium logins in order to skip offline authentication
 add-premium: '&2Aggiunto alla lista dei giocatori Premium'
+
+# Player activated premium logins in order to skip offline authentication
+add-premium-other: '&2Il giocatore inserito è stato aggiunto alla lista dei giocatori Premium'
 
 # Player is already set be a paid account
 already-exists: '&4Fai già parte della lista dei giocatori Premium'
