@@ -7,3 +7,4 @@
 * [[German]]
 * [[Spanish]]
 * [[Italian]]
+* [[Polish]]
