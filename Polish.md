@@ -1,3 +1,4 @@
+```
 # FastLogin localization
 # FastLogin polish localization by artur9010 <admin@artur9010.pl> [ucraft.pl]
 # ----
@@ -96,3 +97,4 @@ premium-warning: '&cUWAGA: &7Ta komenda powinna zostac uzyta &c&lTYLKO I WYLACZN
 &7Wpisz ponownie &3/premium &7aby kontynuowac.'
 
 # ========= Bungee/Waterfall only ================================
+```
