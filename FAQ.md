@@ -26,7 +26,7 @@
 
 
 ###### Offline Mode
-In offline mode step 2-7 is skipped. So a login request is directly followed by 8.
+In offline mode step 2-7 is skipped. So 9) directly followed after 1).
 
 ###### More details
 http://wiki.vg/Protocol#Login
