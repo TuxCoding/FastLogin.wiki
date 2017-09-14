@@ -1,4 +1,5 @@
-[[Home]]
+[[Home]] \
+[[FAQ]]
 
 ###### Locale Templates
 
