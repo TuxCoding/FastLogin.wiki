@@ -35,31 +35,31 @@ FastLogin version: 1.9
 # Switch mode is activated and a new (non-whitelist) cracked player tries to join
 switch-kick-message: '&4Solo i giocatori Premium in Whitelist possono entrare nel server'
 
-# Player activated premium logins in order to skip offline authentication
+# GameProfile activated premium logins in order to skip offline authentication
 add-premium: '&2Aggiunto alla lista dei giocatori Premium'
 
-# Player activated premium logins in order to skip offline authentication
+# GameProfile activated premium logins in order to skip offline authentication
 add-premium-other: '&2Il giocatore inserito è stato aggiunto alla lista dei giocatori Premium'
 
-# Player is already set be a paid account
+# GameProfile is already set be a paid account
 already-exists: '&4Fai già parte della lista dei giocatori Premium'
 
-# Player is already set be a paid account
+# GameProfile is already set be a paid account
 already-exists-other: '&4Il giocatore inserito fa già parte della lista dei giocatori Premium'
 
-# Player was changed to be cracked
+# GameProfile was changed to be cracked
 remove-premium: '&2Rimosso dalla lista dei giocatori Premium'
 
-# Player is already set to be cracked
+# GameProfile is already set to be cracked
 not-premium: '&4Non fai parte della lista dei giocatori Premium'
 
-# Player is already set to be cracked
+# GameProfile is already set to be cracked
 not-premium-other: '&4Il giocatore inserito non fa parte della lista dei giocatori Premium'
 
 # Admin wanted to change the premium of a user that isn't known to the plugin
 player-unknown: '&4Il giocatore inserito non è presente nel database'
 
-# ========= Bukkit/Spigot/PaperSpigot/TacoSpigot only ================================
+# ========= Bukkit/Spigot ================================
 
 # The user skipped the authentication, because it was a premium player
 auto-login: '&2Autenticato dall''Account Premium'
@@ -69,7 +69,7 @@ auto-login: '&2Autenticato dall''Account Premium'
 auto-register: '&2Sei stato registrato automaticamente con la password: %password
 Magari la vuoi cambiare?'
 
-# Player is not able to toggle the premium state of other players
+# GameProfile is not able to toggle the premium state of other players
 no-permission: '&4Non hai il permesso di fare ciò'
 
 # Although the console can toggle the premium state, it's not possible for the console itself.
@@ -101,7 +101,7 @@ invalid-requst: '&4Richiesta non valida'
 not-started: '&cIl server non si è ancora avviato completamente. Per favore riprova'
 
 # Warning message if a user invoked /premium command
-premium-warning: '&c&lATTENZIONE: &6Questo comando &lDEVE&6 essere eseguito solo se sei realmente Premium
+premium-warning: '&c&lATTENZIONE: &6Questo comando &lDEVE&6 essere eseguito solo se sei hai acquistato Minecraft
 Scrivi nuovamente &a/premium&6 per confermare'
 
 # ========= Bungee/Waterfall only ================================
