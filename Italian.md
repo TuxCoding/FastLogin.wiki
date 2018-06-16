@@ -1,6 +1,6 @@
 Credits: Maxetto
 
-FastLogin version: 1.9
+FastLogin version: 1.10
 
 ***
 
