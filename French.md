@@ -70,11 +70,11 @@ no-permission: '&4Pas assez de permissions'
 
 # Although the console can toggle the premium state, it's not possible for the console itself.
 # Because the console is not a user. (obviously, isn't it?)
-no-console: '&4Vous n''êtes pas un joueur. Vous ne pouvez pas basculer l''état premium pour YOURSELF en console'
+no-console: '&4Vous n''êtes pas un joueur. Vous ne pouvez pas changer l''état premium pour la console'
 
 # The user wants to toggle premium state, but BungeeCord support is enabled. This means the server have to communicate
 # with the BungeeCord first which will establish a connection with the database server.
-wait-on-proxy: '&6Envoyer une requete...'
+wait-on-proxy: '&6Envoyer une requête...'
 
 # When ProtocolLib is enabled and the plugin is unable to continue handling a login request after a requested premium
 # authentication. In this state the client expects a success packet with a encrypted connection or disconnect packet.
@@ -98,7 +98,7 @@ invalid-requst: '&4Requête invalide'
 not-started: '&cLe serveur n''est pas encore complètement démarré. Veuillez réessayer'
 
 # Warning message if a user invoked /premium command
-premium-warning: '&c&lATTENTION: &6Cette commande devrait &lonly&6 être invoqué si vous êtes propriétaire de ce compte minecraft payant
+premium-warning: '&c&lATTENTION: &6Cette commande devrait &lseulement&6 être invoqué si vous êtes propriétaire de ce compte minecraft payant
 Taper &a/premium&6 à nouveau pour confirmer'
 
 # ========= Bungee/Waterfall only ================================
