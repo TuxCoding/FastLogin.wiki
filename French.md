@@ -98,7 +98,7 @@ invalid-requst: '&4Requête invalide'
 not-started: '&cLe serveur n''est pas encore complètement démarré. Veuillez réessayer'
 
 # Warning message if a user invoked /premium command
-premium-warning: '&c&lATTENTION: &6Cette commande devrait &lseulement&6 être invoqué si vous êtes propriétaire de ce compte minecraft payant
+premium-warning: '&c&lATTENTION: &6Cette commande devrait &lseulement&6 être invoquée si vous êtes propriétaire de ce compte minecraft payant
 Taper &a/premium&6 à nouveau pour confirmer'
 
 # ========= Bungee/Waterfall only ================================
