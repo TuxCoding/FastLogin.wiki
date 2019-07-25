@@ -97,7 +97,7 @@ invalid-requst: '&4Solicitud inválida'
 not-started: '&cEl servidor aún no termina de iniciarse. Por favor intenta más tarde.'
 
 # Warning message if a user invoked /premium command
-premium-warning: '&c&lATENCIÓN: &6Este comando debe ser ejecutado &lúnicamnte&6 cuando &lTU&6 eres el dueño de esta cuenta &lPREMIUM&6'
+premium-warning: '&c&lATENCIÓN: &6Este comando debe ser ejecutado &lúnicamente&6 cuando &lTÚ&6 eres el dueño de esta cuenta de Minecraft pagada.'
 Usa &a/premium&6 nuevamente para confirmar'
 
 # ========= Bungee/Waterfall only ================================
