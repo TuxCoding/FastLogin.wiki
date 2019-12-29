@@ -1,3 +1,4 @@
+``` YAML
 # FastLogin localization
 # Project site: https://www.spigotmc.org/resources/fastlogin.14153
 # Source code: https://github.com/games647/FastLogin
@@ -96,3 +97,4 @@ premium-warning: '&c&lWARNUNG: &6Dieser Befehl sollte nur benutzt werden, wenn d
 # ========= Bungee/Waterfall only ================================
 
 
+```
