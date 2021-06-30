@@ -10,7 +10,7 @@
 6. [What happens if a paid account joins with a used username?](#what-happens-if-a-paid-account-joins-with-a-used-username)
 7. [Does the plugin have BungeeCord support?](#does-the-plugin-have-bungeecord-support)
 8. [Could premium players have a premium UUID and Skin?](#could-premium-players-have-a-premium-uuid-and-skin)
-9. [Is this plugin compatible with Cauldron?](#is-this-plugin-compatible-with-cauldron)
+9. [Is this plugin compatible with Microsoft accounts?](#is-this-plugin-compatible-with-microsoft-accounts)
 
 #### How does minecraft logins work?
 ###### Online Mode
@@ -83,8 +83,9 @@ Yes it has. See the how to install above.
 #### Could premium players have a premium UUID and Skin?
 Since 0.7 both features are implemented. You can check the config.yml in order to activate it.
 
-#### Is this plugin compatible with Cauldron?
-It's not tested yet, but all needed methods also exists in Cauldron so it could work together.
+#### Is this plugin compatible with Microsoft accounts
+
+Yes, Microsoft account system only change how you login into your account. The authentication protocol to verify that you are the owner of a Minecraft account stays the same.
 
 ***
 
