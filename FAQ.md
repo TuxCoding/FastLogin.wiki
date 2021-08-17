@@ -85,7 +85,7 @@ Since 0.7 both features are implemented. You can check the config.yml in order t
 
 #### Is this plugin compatible with Microsoft accounts
 
-Yes, Microsoft account system only change how you login into your account. The authentication protocol to verify that you are the owner of a Minecraft account stays the same.
+Yes, Microsoft account system only change how you login into your account. The authentication protocol when you join a server in order to verify that you are the owner of a Minecraft account stays the same.
 
 ***
 
