@@ -1,33 +1,33 @@
 ```
-# FastLogin localization
-# FastLogin polish localization by artur9010 <admin@artur9010.pl> [ucraft.pl]
+# FastLogin tłumaczenie
+# FastLogin polskie tłumaczenie by artur9010, _wisnia <admin@artur9010.pl> [ucraft.pl]
 # ----
-# Project site: https://www.spigotmc.org/resources/fastlogin.14153
-# Source code: https://github.com/games647/FastLogin
+# Witryna projektu: https://www.spigotmc.org/resources/fastlogin.14153
+# Kod źródłowy: https://github.com/games647/FastLogin
 #
-# You can access the newest locale here:
+# Dostęp do najnowszego tłumaczenia znajdziesz tutaj:
 # https://github.com/games647/FastLogin/blob/master/core/src/main/resources/messages.yml
 #
-# You want to have language template? Visit the Github Wiki here:
+# Chcesz uzyskać szablon tłumaczenia? Odwiedź Wikipedię Github tutaj:
 # https://github.com/games647/FastLogin/wiki/English
 
-# In order to split a message into seperate lines you could just make a new line, but keep the '
-# Example:
-# bla: '&aFirst line
-# Second line
-# Third line'
+# W przypadku oddzielenia wiadomości na kilka linijek, musisz stworzyć nową linijkę, ale bez '
+# Przykład:
+# bla: '&aPierwsza linijka
+# Druga linijka
+# Trzecia linijka'
 
-# If you want to disable a message, you can just set it to a empty value.
-# In this case no message will be sent
-# Example:
+# Jeżeli chcesz wyłączyć wiadomość, wystarczy że wartość zostawisz pustą.
+# W tym przypadku wiadomość nie zostanie wysłana
+# Przykład:
 # bla: ''
 
 # ========= Shared (BungeeCord and Bukkit)   ============
 
-# Switch mode is activated and a new (non-whitelist) cracked player tries to join
+# Switch mode jest włączony i nowi (nie dodani na białą listę) nieautoryzowani gracze, którzy próbują wejść na serwer
 switch-kick-message: '&cTylko konta premium i wybrane osoby nopremium moga wejsc na serwer.'
 
-# Player activated premium logins in order to skip offline authentication
+# Gdy racz włączy logowanie premium
 add-premium: '&7Zostales dodany do listy graczy premium.'
 
 # Player activated premium logins in order to skip offline authentication
