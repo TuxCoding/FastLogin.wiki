@@ -1,3 +1,4 @@
+```yml
 # FastLogin localization
 # Project site: https://www.spigotmc.org/resources/fastlogin.14153
 # Source code: https://github.com/games647/FastLogin
@@ -95,3 +96,4 @@ Zadaj znova &a/premium&6 aby si to potvrdil'
 
 # ========= Bungee/Waterfall only ================================
 
+```
