@@ -1,3 +1,0 @@
-Im trying to set up fastlogin, but i keep getting this error, i already checked and reinstalled fastlogin plugin and also the authme and protocollib plugins in case those were the problem, but they arent, if you have any idea what could these be and/or know any solution, it would be great!
-![image](https://github.com/games647/FastLogin/assets/161782537/6bfef1da-d6e7-4c4b-bcd7-dcf478142199)
-I have no clue what "hikari config" or "thread context" is, if anyone can help, it'd be great
